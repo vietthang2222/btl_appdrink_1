@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952408249747",
+    "project_id": "appdrink-c6da1",
+    "storage_bucket": "appdrink-c6da1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952408249747:android:5d5d1f7893fa77dc560466",
+        "android_client_info": {
+          "package_name": "com.example.btl_appdrink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn2FHacFDRBjY8Q_mzsIOTSLbyHGyFr10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
